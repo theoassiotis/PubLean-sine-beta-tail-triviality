@@ -1,0 +1,40 @@
+Clean Cloud compilation and ordinary statement/axiom checks
+Source commit: 560401b800304ac01dc0bba8751e65ad3a33f867
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+
+source-check: exit 0; elapsed 15.256 s
+Checked 3042 files, 2979 Lean sources and 10 statement contracts.
+
+lake-build: exit 0; elapsed 1692.390 s
+Build completed successfully (11738 jobs).
+
+solution-build: exit 0; elapsed 13.400 s
+Build completed successfully (11739 jobs).
+
+statement-axioms: exit 0; elapsed 3.124 s
+'SineBetaTailTriviality.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBetaTailTriviality.proposition_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBetaTailTriviality.corollary_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBetaTailTriviality.corollary_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SineBetaTailTriviality.corollary_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.tail_triviality_dlr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.tail_triviality_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.gibbs_extremality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.diffusion_ergodicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.collision_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.symmetric_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.cutoff_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.localized_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.compact_tail_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.tail_translation_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+axiom-policy: exit 0; elapsed 17.366 s
+Checked 3042 files, 2979 Lean sources and 10 statement contracts.
+Checked 15 reported axiom closures.
+
+Initial manifest parser attempt:
+Source commit: 191ccc36533c4e148b68620de8ea75040036aa56
+lake --no-cache build: exit 1 before Lean source elaboration
+lake-manifest.json: packages: package entry: name: expected a `Name`, got '"lean-col-non-col"'
+
+This file contains selected stdout lines. Full raw log hashes are recorded in cloud-build.json.

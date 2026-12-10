@@ -22,4 +22,4 @@ The comparator library retains its TailComparator namespace and module paths. Th
 
 The production library default target excludes the unfinished challenge. The configurations cover the numbered results and both proofs of Theorem 1.1. No definition holes are allowed. Only propext, Classical.choice and Quot.sound are permitted as proof axioms. Explicit literature estimates in conditional mathematical wrappers are described in CORRESPONDENCE.md.
 
-[Recorded outcomes](VERIFICATION_REPORT.md) · [Exact signatures](verification/statements.json)
+[Recorded outcomes](VERIFICATION_REPORT.md) · [Clean-build evidence](verification/evidence/cloud-build.json) · [Exact signatures](verification/statements.json)

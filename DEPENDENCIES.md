@@ -33,4 +33,4 @@ These packages provide canonical DLR uniqueness and the circular Sineβ law, fac
 | batteries | 4453b52d2468f4c346a8711d728c0742e7483c9b |
 | Cli | 34d2efffcb6dc8d5f3537cf6a7f88bfaa999ec49 |
 
-The full dependency graph is locked by lake-manifest.json. All bundled manifests use the same public revisions. The release-level Mathlib pin takes precedence over older fallback revisions in the original companion configurations, matching the dependency graph already used for the checked formalisation. [Source metadata](verification/source.json) · [Notices](THIRD_PARTY_NOTICES.md)
+The full dependency graph is locked by lake-manifest.json. Hyphenated package names use Lean’s quoted-name encoding in manifests, and each bundled manifest identifies its own package. All bundled manifests use the same public revisions. The release-level Mathlib pin takes precedence over older fallback revisions in the original companion configurations, matching the dependency graph already used for the checked formalisation. [Source metadata](verification/source.json) · [Notices](THIRD_PARTY_NOTICES.md)
