@@ -1,0 +1,30 @@
+name = "sine-beta-tail-triviality"
+version = "0.1.0"
+defaultTargets = ["SineBetaTailTriviality"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[require]]
+name = "sine-beta-dlr"
+path = "vendor/sine-beta-dlr"
+
+[[require]]
+name = "sine-beta-mom"
+path = "vendor/sine-beta-mom"
+
+[[require]]
+name = "lean-col-non-col"
+path = "vendor/lean-col-non-col"
+
+[[lean_lib]]
+name = "SineBetaTailTriviality"
+
+[[lean_lib]]
+name = "TailComparator"
+srcDir = "comparators"

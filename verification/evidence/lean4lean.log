@@ -1,0 +1,4 @@
+Pinned Lean4Lean from Lean v4.36.0-rc1, read-only network-isolated Bubblewrap, two CPUs
+Solution export SHA-256 3048f34323ac1d2e8048b450fd994143ce48ef075286c2d8a0d51d225ea11e4a
+real	25m0.017s
+Exit 124 (timeout before a kernel verdict).

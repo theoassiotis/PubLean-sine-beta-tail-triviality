@@ -1,0 +1,19 @@
+Build completed successfully (11738 jobs).
+exit 0
+'TailComparator.tail_triviality_dlr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.tail_triviality_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.gibbs_extremality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.diffusion_ergodicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.collision_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.symmetric_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.cutoff_norms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.localized_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.compact_tail_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailComparator.tail_translation_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+exit 0
+Build completed successfully (11738 jobs).
+Ordinary build exit 0
+All ten axiom declarations matched the entries above exactly.
+Axiom consumer exit 0
+Ordinary solution-module replay exit 0

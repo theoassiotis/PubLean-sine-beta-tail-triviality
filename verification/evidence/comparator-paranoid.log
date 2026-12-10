@@ -1,0 +1,15 @@
+Toolchain leanprover/lean4:v4.36.0-rc1
+Resolving dependencies
+Building TailComparator.Challenge
+Build completed successfully (8442 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, TailComparator.tail_triviality_dlr, TailComparator.tail_triviality_correlation, TailComparator.gibbs_extremality, TailComparator.diffusion_ergodicity, TailComparator.collision_dichotomy, TailComparator.symmetric_entropy, TailComparator.cutoff_norms, TailComparator.localized_entropy_bound, TailComparator.compact_tail_invariance, TailComparator.tail_translation_invariance, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from TailComparator.Challenge
+Building TailComparator.Solution
+Build completed successfully (11739 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, TailComparator.tail_triviality_dlr, TailComparator.tail_triviality_correlation, TailComparator.gibbs_extremality, TailComparator.diffusion_ergodicity, TailComparator.collision_dichotomy, TailComparator.symmetric_entropy, TailComparator.cutoff_norms, TailComparator.localized_entropy_bound, TailComparator.compact_tail_invariance, TailComparator.tail_translation_invariance, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from TailComparator.Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+real	29m27.106s
+user	0m0.221s
+sys	0m0.077s
+Exit 143; optional suite incomplete after paranoid kernel acceptance.

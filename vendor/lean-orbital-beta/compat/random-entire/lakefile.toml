@@ -1,0 +1,21 @@
+name = "orbitalBetaRandomEntireCompat"
+version = "0.1.0"
+defaultTargets = ["OrbitalBetaRandomEntire"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "lean-orbital-beta"
+path = "../.."
+
+[[require]]
+name = "mathlib"
+path = "../../.lake/packages/mathlib"
+
+[[lean_lib]]
+name = "OV"
+srcDir = "upstream"
+
+[[lean_lib]]
+name = "OrbitalBetaRandomEntire"

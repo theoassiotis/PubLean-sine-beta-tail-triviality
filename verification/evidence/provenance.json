@@ -1,0 +1,26 @@
+{
+  "historical_records": {
+    "lean4lean.log": {
+      "original_sha256": "e222167ef32b55bc32a1448af706f170e1b22296c0a8f27cabc3737df6cc2431",
+      "public_sha256": "52fef9f09808a909972e79ddd81cfbbe826f8a1a54bbe323d29c89d1b2da10a1"
+    },
+    "sandbox-preflight.log": {
+      "original_sha256": "ff32e38fd6a16e376269e41a7be8ffda4959835cda245d0fe33d4b2e7d55e928",
+      "public_sha256": "858549ad1117679d1387b08d8311ee5748013091b246710173f8783758b0d0be"
+    },
+    "comparator-default.log": {
+      "original_sha256": "f578c84935fadbf68370c9ea045f2449e39fb56d28a55b529eb6485827be6fa8",
+      "public_sha256": "073f6127d31ed4a9cf79c243bf2ffbfe150130a2dc3d564f657f24442a0268e0"
+    },
+    "comparator-paranoid.log": {
+      "original_sha256": "79a60a7e49b5c603b23f948ca621ce745eb73837163e323c474ce9990eb61fd5",
+      "public_sha256": "2fffad62fa2bc826762701cc059fcd8b48261597881b6d48f1a351d3ebff9b77"
+    },
+    "ordinary-checks.log": {
+      "original_sha256": "35ccae9ef447bdf87797220e8433c39a2f02737a59663c151a43135f2180b98c",
+      "public_sha256": "0e0b9278c6637525b8b4517172765e48ec9a9f3415bfc857f1afd238d3439e31"
+    }
+  },
+  "redaction": "Excerpts omit private revisions, paths and process narratives. Verdict and unsuccessful-check statuses are preserved.",
+  "binding": "Executable mathematical tokens preserved; packaging paths and entry points adapted. No packaged-snapshot build verdict."
+}

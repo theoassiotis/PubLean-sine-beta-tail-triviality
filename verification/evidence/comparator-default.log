@@ -1,0 +1,11 @@
+Resolving dependencies
+Building TailComparator.Challenge
+Build completed successfully (8442 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, TailComparator.tail_triviality_dlr, TailComparator.tail_triviality_correlation, TailComparator.gibbs_extremality, TailComparator.diffusion_ergodicity, TailComparator.collision_dichotomy, TailComparator.symmetric_entropy, TailComparator.cutoff_norms, TailComparator.localized_entropy_bound, TailComparator.compact_tail_invariance, TailComparator.tail_translation_invariance, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from TailComparator.Challenge
+Building TailComparator.Solution
+Build completed successfully (11739 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, TailComparator.tail_triviality_dlr, TailComparator.tail_triviality_correlation, TailComparator.gibbs_extremality, TailComparator.diffusion_ergodicity, TailComparator.collision_dichotomy, TailComparator.symmetric_entropy, TailComparator.cutoff_norms, TailComparator.localized_entropy_bound, TailComparator.compact_tail_invariance, TailComparator.tail_translation_invariance, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from TailComparator.Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit 0

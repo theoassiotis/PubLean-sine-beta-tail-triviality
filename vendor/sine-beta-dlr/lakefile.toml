@@ -1,0 +1,131 @@
+name = "sine-beta-dlr"
+version = "0.1.0"
+defaultTargets = ["SineBetaDLR"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[require]]
+name = "cbetae-moments"
+path = "../cbetae-moments"
+
+[[require]]
+name = "lean-orbital-beta"
+path = "../lean-orbital-beta"
+
+[[lean_lib]]
+name = "SineBetaDLR"
+
+[[lean_lib]]
+name = "OV"
+srcDir = "../lean-orbital-beta/compat/random-entire/upstream"
+globs = [
+  "OV.AlmostSureBridge",
+  "OV.AlternatingPolynomialRoots",
+  "OV.AugmentedResidueJacobian",
+  "OV.BorderedPolynomial",
+  "OV.BorderedPositivity",
+  "OV.BorderedRoots",
+  "OV.CanonicalProduct",
+  "OV.CoherentArrays",
+  "OV.ComposedLinks",
+  "OV.Converse",
+  "OV.Coordinates",
+  "OV.Definitions",
+  "OV.DirichletWeights",
+  "OV.DixonAnderson",
+  "OV.DixonAndersonDensity",
+  "OV.DixonAndersonResidueDensity",
+  "OV.EnsembleConsistencyReduction",
+  "OV.EnsembleDensities",
+  "OV.EnsembleLaws",
+  "OV.EnsembleNormalization",
+  "OV.EnsemblePositiveMass",
+  "OV.EnsembleSimpleRows",
+  "OV.Factorisation",
+  "OV.Fatou",
+  "OV.FiniteMarkov",
+  "OV.FiniteOrbital",
+  "OV.FiniteProductDensity",
+  "OV.Forward",
+  "OV.GammaRootChangeVariables",
+  "OV.GammaRootChart",
+  "OV.GammaRootDerivative",
+  "OV.GammaRootFactorization",
+  "OV.GammaRootIntegral",
+  "OV.GammaRootJacobian",
+  "OV.GammaRootSeparation",
+  "OV.HuaArgumentBounds",
+  "OV.HuaComplexProduct",
+  "OV.HuaIntegralFactorization",
+  "OV.HuaInterlacingIntegral",
+  "OV.HuaPickrellAdjacentIntegral",
+  "OV.HuaPickrellConsistency",
+  "OV.HuaPickrellIntegrability",
+  "OV.HuaPickrellNormalization",
+  "OV.HuaPickrellPowers",
+  "OV.HuaPickrellRawTransport",
+  "OV.HuaProductIdentities",
+  "OV.HuaRootChart",
+  "OV.Injectivity",
+  "OV.Interlacing",
+  "OV.InterlacingCharts",
+  "OV.InterlacingDensityComposition",
+  "OV.InverseGammaIntegrability",
+  "OV.InverseLaguerreAdjacentIntegral",
+  "OV.InverseLaguerreConsistency",
+  "OV.InverseLaguerreIntegrability",
+  "OV.InverseLaguerreNormalization",
+  "OV.InverseLaguerreRawTransport",
+  "OV.Jets",
+  "OV.LaguerreChangeVariables",
+  "OV.LaguerreCoordinates",
+  "OV.LaguerreIntegralFactorization",
+  "OV.LaguerreProductIdentities",
+  "OV.Majorant",
+  "OV.MixedGammaIntegral",
+  "OV.NeretinLaguerreIntegral",
+  "OV.OrbitalPolynomial",
+  "OV.OrbitalResidues",
+  "OV.OrbitalRootMap",
+  "OV.OrbitalRoots",
+  "OV.ParameterFunctions",
+  "OV.Proposition25",
+  "OV.QuadraticProduct",
+  "OV.ReciprocalInterlacing",
+  "OV.ReciprocalLaguerreIntegral",
+  "OV.ReciprocalLaguerreWeight",
+  "OV.ReciprocalProducts",
+  "OV.ResidueProduct",
+  "OV.ReverseResidues",
+  "OV.ReverseRootChart",
+  "OV.ReverseRootDerivative",
+  "OV.ReverseRootJacobian",
+  "OV.RootCoefficientJacobian",
+  "OV.Split",
+  "OV.StateSpaces",
+  "OV.StrictInterlacing",
+  "OV.StrictOrbitalRoots",
+  "OV.Tail",
+  "OV.TailMarkov",
+  "OV.VandermondeBound",
+  "OV.Zeros",
+]
+
+[[lean_lib]]
+name = "OrbitalBetaRandomEntire"
+srcDir = "../lean-orbital-beta/compat/random-entire"
+globs = [
+  "OrbitalBetaRandomEntire.AnalyticExport",
+  "OrbitalBetaRandomEntire.CoherenceAdapter",
+  "OrbitalBetaRandomEntire.EnsembleApplicationAdapter",
+  "OrbitalBetaRandomEntire.EnsemblePointConfiguration",
+  "OrbitalBetaRandomEntire.FunctionLawExport",
+  "OrbitalBetaRandomEntire.NativeRowExtension",
+  "OrbitalBetaRandomEntire.StateAdapter",
+]

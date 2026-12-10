@@ -1,0 +1,5 @@
+Historical launcher attempts; all exited 1.
+bwrap: setting up uid map: Read-only file system
+bwrap: Can't create file /run/user: Read-only file system
+error: Child exited with 1
+error: read-only file system (error code: 30)

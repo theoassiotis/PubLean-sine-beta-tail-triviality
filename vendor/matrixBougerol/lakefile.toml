@@ -1,0 +1,19 @@
+name = "matrixBougerol"
+version = "0.1.0"
+defaultTargets = ["MatrixBougerol"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[require]]
+name = "laguerrePilot"
+path = "../laguerrePilot"
+
+[[require]]
+name = "cauchyMoments"
+path = "../cauchyMoments"
+
+[[lean_lib]]
+name = "MatrixBougerol"

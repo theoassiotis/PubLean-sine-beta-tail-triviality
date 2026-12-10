@@ -1,0 +1,21 @@
+{
+  "challenge_module": "TailComparator.Challenge",
+  "solution_module": "TailComparator.Solution",
+  "theorem_names": [
+    "TailComparator.tail_triviality_dlr",
+    "TailComparator.tail_triviality_correlation",
+    "TailComparator.gibbs_extremality",
+    "TailComparator.diffusion_ergodicity",
+    "TailComparator.collision_dichotomy",
+    "TailComparator.symmetric_entropy",
+    "TailComparator.cutoff_norms",
+    "TailComparator.localized_entropy_bound",
+    "TailComparator.compact_tail_invariance",
+    "TailComparator.tail_translation_invariance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

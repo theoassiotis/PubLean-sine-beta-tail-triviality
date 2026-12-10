@@ -1,0 +1,87 @@
+module
+
+public import CBetaE.Proposition28
+
+public import CBetaE.GammaRatios
+public import CBetaE.ContinuousSourceDomain
+
+public import CBetaE.ScaledGammaRatios
+public import CBetaE.BetaTwoLimit
+
+public import CBetaE.PatternPowerBounds
+public import CBetaE.PatternWeightLimit
+public import CBetaE.CompressedSamplingIntegral
+
+public import CBetaE.CofinalGammaRatios
+
+public import CBetaE.UniformPatternWeight
+
+public import CBetaE.Proposition12
+
+public import CBetaE.SmallBetaLimit
+public import CBetaE.BranchingDensityBound
+public import CBetaE.DensityBoundaryConvention
+public import CBetaE.GammaProductMonotonicity
+public import CBetaE.Proposition24
+
+public import CBetaE.OrbitalArrayIntegral
+public import CBetaE.OrbitalBetaBase
+public import CBetaE.SelbergDomain
+
+public import CBetaE.Lemma35
+public import CBetaE.OneCoefficientConsequences
+
+public import CBetaE.Lemma36
+public import CBetaE.TwoCoefficientConsequences
+public import CBetaE.Theorem11
+
+public import CBetaE.Proposition13
+
+public import CBetaE.JackPolynomialLeadingTerm
+
+public import CBetaE.JackZeroStability
+public import CBetaE.BoundedJackSignatures
+
+public import CBetaE.JackPieriEndpoints
+public import CBetaE.TwoStepJackBranching
+public import CBetaE.JackReflectionObstruction
+public import CBetaE.JackFirstSwap
+
+public import CBetaE.PieriRationalKernel
+public import CBetaE.PieriVerticalStrips
+public import CBetaE.PieriBranchFactorRatios
+public import CBetaE.PieriTopBoundary
+public import CBetaE.PieriLowerBoundary
+public import CBetaE.PieriCoherence
+public import CBetaE.PieriBranchingCompatibility
+public import CBetaE.JackOneBoxPieri
+public import CBetaE.PieriMixedCardinal
+public import CBetaE.PieriSubsetKernelCoefficients
+public import CBetaE.PieriTopStripBoundary
+public import CBetaE.PieriStripCoherence
+public import CBetaE.PieriStripBoundaryGeometry
+public import CBetaE.PieriStripWallKernel
+public import CBetaE.PieriStripWallCoefficient
+public import CBetaE.PieriStripBranchingCompatibility
+public import CBetaE.JackElementaryPieri
+public import CBetaE.JackSymmetry
+public import CBetaE.ConjugatePieriBranching
+public import CBetaE.FiniteDualCauchy
+public import CBetaE.CircularJackRotation
+public import CBetaE.CircularJackOperator
+public import CBetaE.CircularJackPairAction
+public import CBetaE.ShiftedGridSupport
+public import CBetaE.ShiftedJackConstruction
+public import CBetaE.ShiftedJackInterpolation
+public import CBetaE.ShiftedJackHighestComponent
+public import CBetaE.SignatureGridUnisolvence
+public import CBetaE.ShiftedSekiguchiEigenfunction
+public import CBetaE.DifferentialSekiguchiEigenfunction
+public import CBetaE.DifferentialSpectralCoefficients
+public import CBetaE.JackCircularEigenfunction
+public import CBetaE.CircularDensityVandermonde
+public import CBetaE.CircularDensitySlices
+public import CBetaE.CircleChordProductBounds
+public import CBetaE.CircularJackProjection
+public import CBetaE.DysonNormalization
+public import CBetaE.UnconditionalPaperTheorems

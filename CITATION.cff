@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "Sine beta is tail trivial: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+  - family-names: Suzuki
+    given-names: Kohei
+preferred-citation:
+  type: article
+  title: "Sine beta is tail trivial"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+    - family-names: Suzuki
+      given-names: Kohei
+  year: 2026
+  url: "https://arxiv.org/abs/2610.10849v1"

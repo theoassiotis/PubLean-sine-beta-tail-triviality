@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "paper": "Theorem 1.1 (DLR proof)",
+      "declaration": "TailComparator.tail_triviality_dlr",
+      "signature": "theorem tail_triviality_dlr (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) (A : Set Configuration)\n    (hA : @MeasurableSet Configuration tailSigma A) :\n    let \u03bc := (sineBetaLaw \u03b2 h\u03b2 : Measure Configuration)\n    \u03bc A = 0 \u2228 \u03bc A = 1",
+      "signature_token_sha256": "ab3daf5cbe64f108d2a8fb39d7a00a1d7a16732c3e091c62c5c89844215ef951",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.1 (correlation proof)",
+      "declaration": "TailComparator.tail_triviality_correlation",
+      "signature": "theorem tail_triviality_correlation (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) (A : Set Configuration)\n    (hA : @MeasurableSet Configuration tailSigma A) :\n    let \u03bc := (sineBetaLaw \u03b2 h\u03b2 : Measure Configuration)\n    \u03bc A = 0 \u2228 \u03bc A = 1",
+      "signature_token_sha256": "b2642d6887f1ba87639d024154dd722b31899f786daadd45fd9f7d9543dad6a8",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Corollary 1.2",
+      "declaration": "TailComparator.gibbs_extremality",
+      "signature": "theorem gibbs_extremality (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) :\n    let P := sineBetaLaw \u03b2 h\u03b2\n    Nonempty (PaperGibbsSpecification \u03b2 P) \u2227\n    \u2200 \u0393 : PaperGibbsSpecification \u03b2 P, IsFixedKernelGibbs \u0393 P \u2227\n      \u2200 (\u03bd\u2081 \u03bd\u2082 : PointProcess) (a : \u211d\u22650), 0 < a \u2192 a < 1 \u2192\n        IsFixedKernelGibbs \u0393 \u03bd\u2081 \u2192 IsFixedKernelGibbs \u0393 \u03bd\u2082 \u2192\n        (P : Measure Configuration) =\n          a \u2022 (\u03bd\u2081 : Measure Configuration) + (1 - a) \u2022 (\u03bd\u2082 : Measure Configuration) \u2192\n        \u03bd\u2081 = P \u2227 \u03bd\u2082 = P",
+      "signature_token_sha256": "7651d35a71ecc78fdcd5962beff58eb8edc7cf051a31704ec7020e9467407944",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Corollary 1.3",
+      "declaration": "TailComparator.diffusion_ergodicity",
+      "signature": "theorem diffusion_ergodicity (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) :\n    let P := sineBetaLaw \u03b2 h\u03b2\n    let \u03bc := (P : Measure Configuration)\n    Nonempty (PaperSemigroup P) \u2227\n    (\u2200 f : L2 P, ClosedEnergyGraph P f 0 \u2192 \u2203 c : \u211d, f = Lp.const 2 \u03bc c) \u2227\n    \u2200 (T : PaperSemigroup P) (f : L2 P),\n      Tendsto (fun t => T.apply t f) atTop (\ud835\udcdd (Lp.const 2 \u03bc (\u222b \u03b3, f \u03b3 \u2202\u03bc)))",
+      "signature_token_sha256": "7546d0f0b2801b326b73435f67ae3158e3f5803ffe2e4c69f620e480dfa18cdc",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Corollary 1.4",
+      "declaration": "TailComparator.collision_dichotomy",
+      "signature": "theorem collision_dichotomy (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) :\n    let P := sineBetaLaw \u03b2 h\u03b2\n    Nonempty (PaperDiffusion P) \u2227\n    \u2200 X : PaperDiffusion P,\n      (\u03b2 < 1 \u2192 capacity P\n        {\u03b3 | \u00ac (\u03b3 \u2209 X.exceptional \u2227 X.law \u03b3 {w | collisionTime w < \u22a4} = 1)} = 0) \u2227\n      (1 \u2264 \u03b2 \u2192 capacity P\n        {\u03b3 | \u00ac (\u03b3 \u2209 X.exceptional \u2227 X.law \u03b3 {w | collisionTime w = \u22a4} = 1)} = 0)",
+      "signature_token_sha256": "86cec0d91849b35c5a8c8e1b627f6447ace4f9eaffacbef1568d2a8a8cdc0729",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Lemma 2.1",
+      "declaration": "TailComparator.symmetric_entropy",
+      "signature": "theorem symmetric_entropy (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) :\n    let P := sineBetaLaw \u03b2 h\u03b2\n    let \u03bc := (P : Measure Configuration)\n    \u2203 \u03c1 : \u211d \u00d7 \u211d \u2192 \u211d\u22650\u221e, Measurable \u03c1 \u2227\n      meanSimpleOrderedPairs P = (volume : Measure (\u211d \u00d7 \u211d)).withDensity \u03c1 \u2227\n      essSup \u03c1 volume < \u22a4 \u2227\n      \u2200 (\u03c6 : \u211d \u2192 \u211d) (K : \u211d\u22650) (h\u03c6 : HasCompactSupport \u03c6) (hK : LipschitzWith K \u03c6)\n        (a : \u211d) (ha : |a| * (leastLipschitzBound \u03c6 : \u211d) < 1),\n        let D := CompactLipschitzDeformation.ofCompactSupportLeast \u03c6 h\u03c6 hK\n        let hD : |a| * (D.lip : \u211d) < 1 := ha\n        let TPos := localizedDeformation D a hD\n        let TNeg := localizedDeformation D (-a) (by simpa only [abs_neg] using hD)\n        let E := klDiv (\u03bc.map TPos) \u03bc + klDiv (\u03bc.map TNeg) \u03bc\n        E =\n            (\u222b\u207b x, ENNReal.ofReal (-Real.log (1 - (a * deriv \u03c6 x) ^ 2))) +\n            ENNReal.ofReal (\u03b2 / 2) * \u222b\u207b z : \u211d \u00d7 \u211d,\n              \u03c1 z * ENNReal.ofReal (-Real.log\n                (1 - (a * ((\u03c6 z.1 - \u03c6 z.2) / (z.1 - z.2))) ^ 2)) \u2227\n        E < \u22a4 \u2227\n        E \u2264 ENNReal.ofReal (a ^ 2 / (1 - (|a| * (leastLipschitzBound \u03c6 : \u211d)) ^ 2)) *\n          ((\u222b\u207b x, ENNReal.ofReal (deriv \u03c6 x ^ 2)) +\n            ENNReal.ofReal (\u03b2 / 2) * (essSup \u03c1 volume * halfSobolevEnergy \u03c6))",
+      "signature_token_sha256": "969f1829e8243505caa481a0025cd0b98ed334e99ed6968c13edad0a87a29f42",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Lemma 2.2",
+      "declaration": "TailComparator.cutoff_norms",
+      "signature": "theorem cutoff_norms (R : \u211d) (hR : 1 \u2264 R) :\n    halfSobolevEnergy (cutoff R) = halfSobolevEnergy unitCutoff \u2227\n    (\u222b x, deriv (cutoff R) x ^ 2) = 2 / R \u2227\n    \u2200 K : \u211d\u22650, LipschitzWith K (cutoff R) \u2194 1 / R \u2264 (K : \u211d)",
+      "signature_token_sha256": "6f1f4889e40b9920d3253a66fe9b532b893545a1a425f4baec102e6a3c3d2eaf",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 2.3",
+      "declaration": "TailComparator.localized_entropy_bound",
+      "signature": "theorem localized_entropy_bound (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) (a : \u211d) :\n    let \u03bc := (sineBetaLaw \u03b2 h\u03b2 : Measure Configuration)\n    \u2203 C : \u211d\u22650\u221e, C < \u22a4 \u2227\n      \u2200 (R : \u211d) (hR : |a| < R), max 1 (2 * |a|) \u2264 R \u2192\n        klDiv (\u03bc.map (localizedShift R a hR)) \u03bc +\n          klDiv (\u03bc.map (localizedShift R (-a) ((abs_neg a).trans_lt hR))) \u03bc \u2264 C",
+      "signature_token_sha256": "8fd51349efc7b3e63b36fd740d647500d87d35f2d310e289a4b0a592169dd33f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Lemma 3.1",
+      "declaration": "TailComparator.compact_tail_invariance",
+      "signature": "theorem compact_tail_invariance {A : Set Configuration}\n    (hA : @MeasurableSet Configuration tailSigma A)\n    (e : \u211d \u2243\u209c \u211d) {K : Set \u211d} (hK : IsCompact K) (hfix : \u2200 x \u2209 K, e x = x) :\n    configurationPush e \u207b\u00b9' A = A",
+      "signature_token_sha256": "edc1e556fafda7e52988ff47252053979a31bf45e6312d5fa23d655ca1efdc69",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Proposition 3.2",
+      "declaration": "TailComparator.tail_translation_invariance",
+      "signature": "theorem tail_translation_invariance (\u03b2 : \u211d) (h\u03b2 : 0 < \u03b2) (A : Set Configuration)\n    (hA : @MeasurableSet Configuration tailSigma A) (a : \u211d) :\n    (translate a \u207b\u00b9' A) =\u1d50[(sineBetaLaw \u03b2 h\u03b2 : Measure Configuration)] A",
+      "signature_token_sha256": "f011a9dd9c6a48bd718636e1be0169aae2b1d8b18dc04cf8a328aa4ee75e7910",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ]
+}
