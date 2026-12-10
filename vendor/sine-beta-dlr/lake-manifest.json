@@ -18,7 +18,7 @@
       "type": "path",
       "dir": "../cbetae-moments",
       "copy": false,
-      "name": "cbetae-moments",
+      "name": "\u00abcbetae-moments\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -28,7 +28,7 @@
       "type": "path",
       "dir": "../lean-orbital-beta",
       "copy": false,
-      "name": "lean-orbital-beta",
+      "name": "\u00ablean-orbital-beta\u00bb",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
@@ -161,7 +161,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "\u00absine-beta-tail-triviality\u00bb",
+  "name": "\u00absine-beta-dlr\u00bb",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

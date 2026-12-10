@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "\u00absine-beta-tail-triviality\u00bb",
+  "name": "laguerrePilot",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

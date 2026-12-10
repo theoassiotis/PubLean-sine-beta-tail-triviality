@@ -131,7 +131,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "\u00absine-beta-tail-triviality\u00bb",
+  "name": "matrixBougerol",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
